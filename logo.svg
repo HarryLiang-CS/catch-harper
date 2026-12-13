@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 287">
+<defs>
+<g id="catch" transform="translate(116 32) rotate(-4 175 45)">
+<path d="M73 12C45 -9 3 14 6 51S49 102 77 74" transform="rotate(-7 42 45)"/>
+<path d="M141 40C123 16 91 35 94 61S125 96 141 70M143 30L144 84"/>
+<path d="M177 9L177 60Q177 88 203 79M161 34H199" transform="rotate(3 180 40)"/>
+<path d="M258 37C236 21 211 36 213 61S242 96 262 77"/>
+<path d="M282 7L283 88M283 58C298 21 335 27 334 62V89" transform="rotate(5 305 30)"/>
+</g>
+<g id="harper" transform="translate(45 142) rotate(-3 260 46)">
+<path d="M9 1L6 88M76 0L73 88M8 46L73 39" transform="rotate(-7 35 45)"/>
+<path d="M164 40C140 11 104 29 104 58C104 95 144 102 164 72M166 26V88"/>
+<path d="M198 29V88M199 61C201 38 218 25 236 29" transform="rotate(-2 214 55)"/>
+<path d="M263 25L262 115M263 42C279 17 322 21 322 58C322 96 280 98 263 80" transform="rotate(3 290 53)"/>
+<path d="M349 63L406 54C409 22 366 14 350 41C331 73 361 108 405 83"/>
+<path d="M437 31V92M438 61Q447 27 475 29" transform="rotate(3 455 60)"/>
+<path d="M510 4L506 58M503 92L503 94" transform="rotate(7 507 55)"/>
+</g>
+<g id="all"><use xlink:href="#catch" stroke-width="29"/><use xlink:href="#harper" stroke-width="34"/></g>
+<linearGradient id="cream" x2="0" y2="1"><stop stop-color="#fffdf0"/><stop offset=".75" stop-color="#fff8d8"/><stop offset="1" stop-color="#ffe5a3"/></linearGradient>
+<linearGradient id="coral" x2="0" y2="1"><stop stop-color="#ffab4e"/><stop offset=".45" stop-color="#ff8043"/><stop offset=".9" stop-color="#ff553c"/></linearGradient>
+<path id="star" d="M0 -17Q3 -3 13 0Q3 3 0 17Q-3 3 -13 0Q-3 -3 0 -17Z"/>
+<g id="paw"><path d="M-21 13Q-21 8 -10 -4Q1 -17 13 -3Q28 14 18 20Q13 24 1 20Q-23 27 -21 13Z"/><ellipse cx="-24" cy="-8" rx="6" ry="9" transform="rotate(-22 -24 -8)"/><ellipse cx="-9" cy="-22" rx="7" ry="10"/><ellipse cx="9" cy="-22" rx="7" ry="10"/><ellipse cx="24" cy="-8" rx="6" ry="9" transform="rotate(22 24 -8)"/></g>
+</defs>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<g stroke="#964121" transform="translate(0,9)"><use xlink:href="#catch" stroke-width="57"/><use xlink:href="#harper" stroke-width="61"/></g>
+<g stroke="#572b21" transform="translate(0,5)"><use xlink:href="#catch" stroke-width="58"/><use xlink:href="#harper" stroke-width="62"/></g>
+<g stroke="#572b21"><use xlink:href="#catch" stroke-width="58"/><use xlink:href="#harper" stroke-width="62"/></g>
+<g stroke="#fffcef"><use xlink:href="#catch" stroke-width="49"/><use xlink:href="#harper" stroke-width="53"/></g>
+<g stroke="#642f21"><use xlink:href="#catch" stroke-width="40"/><use xlink:href="#harper" stroke-width="45"/></g>
+<use xlink:href="#catch" stroke="#d98538" stroke-width="30" y="3"/><use xlink:href="#catch" stroke="url(#cream)" stroke-width="29" y="-1"/>
+<use xlink:href="#harper" stroke="#d73423" stroke-width="34" y="3"/><use xlink:href="#harper" stroke="url(#coral)" stroke-width="34" y="-2"/>
+<path stroke="#ffdb9b" stroke-width="5" d="M37 153l3 11M105 151l1 8M152 195l3 -5M313 176l7 -4M398 177l6 -5M550 126l-3 10"/>
+<g transform="translate(511 57) rotate(17)"><use xlink:href="#paw" stroke="#632c1e" stroke-width="16"/><use xlink:href="#paw" stroke="#fff8de" stroke-width="10" fill="#ff7044"/><use xlink:href="#paw" fill="#ff7044"/></g>
+<g fill="#ffd553" stroke="#a55524" stroke-width="3"><use xlink:href="#star" transform="translate(64 84) rotate(-12) scale(1.15)"/><use xlink:href="#star" transform="translate(558 67) rotate(4) scale(.7)"/><use xlink:href="#star" transform="translate(91 43) rotate(10) scale(.6)"/></g></g>
+</svg>
